@@ -3,6 +3,6 @@ I design experiments, build statistical models, and develop reproducible analyti
 
 I'm particularly interested in mixed model methodology, experimental design, and translating complex data into decisions that matter — whether that's advancing a biotechnology trait through a development pipeline or helping a small research team get more out of their data.
 
-Currently available for freelance statistical consulting projects. Open to full-time R&D opportunities in agricultural biotechnology and related fields.
+Currently available for freelance statistical consulting projects.
 
 [Portfolio](https://celestemfalcon.github.io) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=UFjjYlIAAAAJ)
